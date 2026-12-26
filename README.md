@@ -2,8 +2,8 @@
 
 ## 本次快照 / Snapshot
 
-- **截止时间日期 / Cutoff date**: **2026-12-26 21:28 CST**（2026-12-26 13:28 UTC）
-- **封禁数量 / Total banned IPs**: **3205**（IPv4 3205 / IPv6 0）
+- **截止时间日期 / Cutoff date**: **2026-12-26 22:14 CST**（2026-12-26 14:14 UTC）
+- **封禁数量 / Total banned IPs**: **3225**（IPv4 3225 / IPv6 0）
 - **同步频率 / Update cadence**: 每 6 小时自动同步（`blacklist-publish.timer`）
 - 受信任 IP、私网与元数据网段已排除；数据来自本机 nftables 永久黑名单。
 
